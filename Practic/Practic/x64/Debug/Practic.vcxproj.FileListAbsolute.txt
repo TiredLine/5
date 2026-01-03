@@ -1,0 +1,5 @@
+C:\Users\samoz\OneDrive\Рабочий стол\Практика\Practic\Practic\x64\Debug\Practic.vcxproj.AssemblyReference.cache
+C:\Users\samoz\OneDrive\Рабочий стол\Практика\Practic\Practic\x64\Debug\Practic.generalForm.resources
+C:\Users\samoz\OneDrive\Рабочий стол\Практика\Practic\Practic\x64\Debug\Practic.vcxproj.GenerateResource.cache
+C:\Users\samoz\OneDrive\Рабочий стол\Практика\Practic\Practic\x64\Debug\Practic.ParametrsForm.resources
+C:\Users\samoz\OneDrive\Рабочий стол\Практика\Practic\Practic\x64\Debug\Practic.WebForm.resources
